@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+fastapi
+uvicorn
+python-dotenv
+pinecone-client
+sentence-transformers
